@@ -13,5 +13,9 @@
 * Division `/` and Modulo `%%`
 * `class(variable)` returns the data types
 * Vector - Combine Function eg. `cvec <- c('U','S','A')`
+* `cvec <- 1:10` creates sequential numeric vector 
+* `matrix(cvec)` creates matrix
+* `matrix(cvec, nrow = 2)` creates matrix of 2 x 5, fills the matrix by column ie 1, 2, 3 in the different column
+* `matrix(1:12, byrow = FALSE, nrow = 4)` creates matrix of 4 x 3, 1, 2, 3, 4 in same column
 
 
