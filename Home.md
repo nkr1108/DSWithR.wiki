@@ -4,6 +4,7 @@
 
 ### **Housekeeping**
 * I used Open Source Edition of RStudio - RStudio Desktop (Best is google :-)). We also need to install R programming language from cran.rstudio site. https://cran.rstudio.com/
+* R Manual - https://cran.r-project.org/doc/manuals/r-release/R-intro.html
 * Interesting point about RStudio - On the right bottom corner, it has list of all the R packages. It also has Help. 
 * Setup default working directory. Tools -> Global Options -> General. Also from Console `getwd()` gives current working directory, similarly we can set working directory as `setwd('Users/xxx/xxx')`
 * Getting help with R `help(topic)` or `??topic`
