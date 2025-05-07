@@ -18,5 +18,9 @@
 * `matrix(cvec)` creates matrix
 * `matrix(cvec, nrow = 2)` creates matrix of 2 x 5, fills the matrix by column ie 1, 2, 3 in the different column
 * `matrix(1:12, byrow = FALSE, nrow = 4)` creates matrix of 4 x 3, 1, 2, 3, 4 in same column
+* `x = rep(NA, 10)` sets a vector of 10 `NA` values (we often populate vectors that we intend to fill with NA, which means ‘not available,’ before actually filling them)
+* `set.seed()` function allows us to replicate our work. Computers are not truly random: they employ ‘pseudo-random’ processes, and ‘setting a seed’ allows us to generate the same ‘random’ process multiple times
+* `rnorm(n, mean = 0, sd = 1)` is used to generate random numbers from a normal (Gaussian) distribution
+
 
 
